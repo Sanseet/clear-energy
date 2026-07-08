@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Clear Energy Driver",
+    "slug": "clear-energy-driver",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["android", "ios"],
+    "icon": "./assets/clear_energy_logo.png",
+    "splash": {
+      "image": "./assets/clear_energy_logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F766E"
+    },
+    "android": {
+      "package": "com.clearenergy.driver",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/clear_energy_logo.png",
+        "backgroundColor": "#0F766E"
+      }
+    }
+  }
+}

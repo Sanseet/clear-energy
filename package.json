@@ -1,0 +1,19 @@
+{
+  "name": "clear-energy-takehome",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "mock-api": "json-server mock-api.json --port 4000 --host 0.0.0.0",
+    "test": "npm run test --workspace=@clear-energy/shared",
+    "customer": "npm run start --workspace=customer",
+    "driver": "npm run start --workspace=driver",
+    "admin": "npm run start --workspace=admin-mobile"
+  },
+  "devDependencies": {
+    "json-server": "^0.17.4",
+    "typescript": "^6.0.3"
+  }
+}
